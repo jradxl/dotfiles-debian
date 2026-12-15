@@ -143,6 +143,16 @@ pathmunge "$HOME/.local/bin"
 alias czm='chezmoi'
 alias czmcd='cd ~/.local/share/chezmoi'
 
+if [[ -f "$HOME/.chezmoi-pac" ]]; then
+    . "$HOME/.chezmoi-pac"
+fi
+if [[ -f "$HOME/.lastversion-pac" ]]; then
+    . "$HOME/.lastversion-pac"
+fi
+
+if [[ -f "$HOME/.bash.d/bash-keychain.sh" ]]; then
+    source "$HOME/.bash.d/bash-keychain.sh"
+fi
 
 echo ""
 echo "ChezMoi Alias: czm"
