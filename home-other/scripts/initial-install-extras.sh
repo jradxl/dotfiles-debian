@@ -1,5 +1,7 @@
 #!/bin/bash
 
+#Version 20261221a
+
 echo "Starting Initial Install..."
 
 pathmunge () {
@@ -28,6 +30,27 @@ else
 fi
 
 ## WHY? sudo systemctl daemon-reload
+
+### CHEZMOI ###
+if [[ $(command -v chezmoi ) ]]; then
+    echo "Good, Chezmoi is already installed."
+else
+    echo "Chezmoi needs to be installed first. Run ./initial-install.sh" 
+    exit 1
+fi
+
+### RUST ###
+if [[ -d "$HOME/.cargo" ]]; then
+    echo "Rust Toolchain already installed."
+else
+    echo "Installing Rust Toolchain"
+    #curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+	curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- --no-modify-path
+fi
+##. "$HOME/.cargo/env"
+#export PATH="$HOME/.cargo/bin:$PATH"
+pathmunge "$HOME/.cargo/bin"
+### End RUST ###
 
 ### NVM and NODE ###
 check-nvm() {
@@ -73,29 +96,6 @@ check-nvm() {
      fi
 }
 check-nvm
-
-exit 0 
-
-### CHEZMOI ###
-if [[ $(command -v chezmoi ) ]]; then
-    echo "Good, Chezmoi is already installed."
-else
-    echo "Chezmoi needs to be installed first. Run ./initial-install.sh" 
-    exit 1
-fi
-
-### RUST ###
-if [[ -d "$HOME/.cargo" ]]; then
-    echo "Rust Toolchain already installed."
-else
-    echo "Installing Rust Toolchain"
-    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-fi
-##. "$HOME/.cargo/env"
-#export PATH="$HOME/.cargo/bin:$PATH"
-pathmunge "$HOME/.cargo/bin"
-
-### End RUST ###
 
 ### RYE for Python ###
 ## RYE No Longer used
