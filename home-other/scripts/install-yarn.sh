@@ -24,7 +24,8 @@ AAA="v6.0.0-rc.25"
 BBB="rc.25"
 
 #echo "${var:8}"
-echo "${LATESTVERSION:5}"
+FRONT="${LATESTVERSION:0:5}"
+TAIL="${LATESTVERSION:5}"
 
 exit 0
 
