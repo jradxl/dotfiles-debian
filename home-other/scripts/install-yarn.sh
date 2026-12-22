@@ -18,6 +18,8 @@ fi
 LATESTVERSION="v$(lastversion --pre https://github.com/yarnpkg/zpm)"
 echo "Latest Yarn Version: $LATESTVERSION"
 
-curl -s "$URL" -O
+DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$LATESTVERSION/yarn-x86_64-unknown-linux-musl.zip"
+
+curl -s "$DOWNLOADURL" -O
 
 exit 0
