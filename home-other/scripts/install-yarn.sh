@@ -31,8 +31,9 @@ echo "$COMPOSITE"
 #DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/$FILENAME"
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$COMPOSITE/$FILENAME"
 
-mkdir -p "$HOME/.yarn"
+DEST="$HOME/.yarn"
+mkdir -p $DEST
 
-( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME")
+( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME"; cp yarn "$DEST"; cp yarn-bin "$DEST" )
 
 exit 0
