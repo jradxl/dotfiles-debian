@@ -18,19 +18,11 @@ fi
 LATESTVERSION="$(lastversion --pre https://github.com/yarnpkg/zpm)"
 echo "Latest Yarn Version: $LATESTVERSION"
 
-##DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$LATESTVERSION/yarn-x86_64-unknown-linux-musl.zip"
-##https://github.com/yarnpkg/zpm/releases/tag/v6.0.0-rc.25
-AAA="v6.0.0-rc.25"
-BBB="rc.25"
-
-#echo "${var:8}"
 FRONT="${LATESTVERSION:0:5}"
 TAIL="${LATESTVERSION:5}"
-echo "v$FRONT-$TAIL"
+COMPOSITE="v$FRONT-$TAIL"
 
-exit 0
-
-DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$AAA/yarn-x86_64-unknown-linux-musl.zip"
+DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/yarn-x86_64-unknown-linux-musl.zip"
 
 
 wget "$DOWNLOADURL"
