@@ -38,7 +38,7 @@ fi
 	if [[ -d "$HOME/.yarn" ]]; then
 	# export PATH="/home/jradley/.yarn/switch/bin:$PATH"
 	pathmunge "$HOME/.yarn/switch/bin"
-	source    "$HOME/.yarn/switch/env
+	source    "$HOME/.yarn/switch/env"
 	# Installer, but updates .bashrc
     # curl -sS https://repo.yarnpkg.com/install | bash
 	echo ""
