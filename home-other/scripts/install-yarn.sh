@@ -28,7 +28,8 @@ COMPOSITE="v$FRONT-$MIDDLE.$TAIL"
 #echo "$TAIL"
 echo "$COMPOSITE"
 
-DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/$FILENAME"
+#DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/$FILENAME"
+DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$COMPOSITE/$FILENAME"
 
 ( cd /tmp; wget "$DOWNLOADURL"; unzip "$FILENAME" )
 
