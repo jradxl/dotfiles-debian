@@ -20,10 +20,17 @@ echo "Latest Yarn Version: $LATESTVERSION"
 
 ##DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$LATESTVERSION/yarn-x86_64-unknown-linux-musl.zip"
 ##https://github.com/yarnpkg/zpm/releases/tag/v6.0.0-rc.25
-AAA="v6.0.0-"
+AAA="v6.0.0-rc.25"
 BBB="rc.25"
 
-DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$AAA$BBB/yarn-x86_64-unknown-linux-musl.zip"
+if [[ "$AAA" == "$LATESTVERSION" ]]; then
+    echo AAA
+else
+    echo BBB
+fi
+exit 0
+
+DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$AAA/yarn-x86_64-unknown-linux-musl.zip"
 
 
 wget "$DOWNLOADURL"
