@@ -34,6 +34,7 @@ DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$COMPOSITE/$FILENA
 DEST="$HOME/.yarn"
 mkdir -p $DEST
 
-( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME"; cp yarn "$DEST/bin"; cp yarn-bin "$DEST/bin" )
+( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME";)
+( cd /tmp; yarn switch postinstall -H "/tmp")
 
 exit 0
