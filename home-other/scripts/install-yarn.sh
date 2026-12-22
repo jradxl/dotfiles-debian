@@ -36,5 +36,7 @@ mkdir -p $DEST
 
 ( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME";)
 ( cd /tmp; yarn switch postinstall -H "/tmp")
+echo "Above message is wrong..."
+
 
 exit 0
