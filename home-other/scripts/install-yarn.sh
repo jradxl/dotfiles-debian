@@ -35,7 +35,6 @@ DEST="$HOME/.yarn"
 mkdir -p $DEST
 
 ( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME";)
-( cd /tmp; unzip -o "$FILENAME")
 #( cd /tmp; yarn switch postinstall -H "/tmp")
 echo "Above message is wrong..."
 
