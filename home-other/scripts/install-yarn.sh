@@ -23,7 +23,7 @@ TAIL="${LATESTVERSION:5}"
 COMPOSITE="v$FRONT-$TAIL"
 
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/yarn-x86_64-unknown-linux-musl.zip"
-
+echo "$DOWNLOADURL"
 
 wget "$DOWNLOADURL"
 
