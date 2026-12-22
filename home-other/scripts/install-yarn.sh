@@ -28,8 +28,8 @@ COMPOSITE="v$FRONT-$MIDDLE.$TAIL"
 #echo "$TAIL"
 echo "$COMPOSITE"
 
-DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/yarn-x86_64-unknown-linux-musl.zip"
+DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/$FILENAME"
 
-( cd /tmp; curl -s "$DOWNLOADURL" -O )
+( cd /tmp; curl -s "$DOWNLOADURL" -O; unzip "$FILENAME" )
 
 exit 0
