@@ -33,6 +33,6 @@ DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$COMPOSITE/$FILENA
 
 mkdir -p "$HOME/.yarn"
 
-( cd /tmp; wget "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME")
+( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME")
 
 exit 0
