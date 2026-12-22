@@ -20,6 +20,9 @@ echo "Latest Yarn Version: $LATESTVERSION"
 
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$LATESTVERSION/yarn-x86_64-unknown-linux-musl.zip"
 
+DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download//releases/latest/download/yarn-x86_64-unknown-linux-musl.zip"
+
+
 wget "$DOWNLOADURL"
 
 #( cd /tmp; curl -s "$DOWNLOADURL" -O )
