@@ -17,6 +17,10 @@ fi
 
 curl -sS https://repo.yarnpkg.com/install | bash
 
+echo ""
+echo "Might as well use the Yarn Switch installer, but"
+echo "it tries to update .bashrc, which is now set readOnly."
+
 exit 0
 
 LATESTVERSION="$(lastversion --pre https://github.com/yarnpkg/zpm)"
