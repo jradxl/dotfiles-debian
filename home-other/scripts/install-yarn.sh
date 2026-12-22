@@ -37,6 +37,7 @@ rm -rf $DEST
 ( cd /tmp; ./yarn switch postinstall -H "/tmp")
 ( cd /tmp; mv -f ./.yarn "$HOME")
 
+echo "And moved to $DEST"
 echo "Finished."
 
 exit 0
