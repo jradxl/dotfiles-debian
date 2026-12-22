@@ -25,7 +25,7 @@ COMPOSITE="v$FRONT-$MIDDLE.$TAIL"
 
 echo "$FRONT"
 echo "$MIDDLE"
-echo "TAIL"
+echo "$TAIL"
 
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/yarn-x86_64-unknown-linux-musl.zip"
 echo "$DOWNLOADURL"
