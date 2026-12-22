@@ -26,7 +26,7 @@ BBB="rc.25"
 #echo "${var:8}"
 FRONT="${LATESTVERSION:0:5}"
 TAIL="${LATESTVERSION:5}"
-echo "$FRONT-$TAIL"
+echo "v$FRONT-$TAIL"
 
 exit 0
 
