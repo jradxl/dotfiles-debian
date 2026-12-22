@@ -35,7 +35,7 @@ mkdir -p $DEST
 
 ( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME";)
 ( cd /tmp; ./yarn switch postinstall -H "/tmp")
-( cd /tmp; mv ./.yarn "$HOME")
+( cd /tmp; mv -f ./.yarn "$HOME")
 
 echo "Finished."
 
