@@ -28,7 +28,6 @@ COMPOSITE="v$FRONT-$MIDDLE.$TAIL"
 #echo "$TAIL"
 #echo "$COMPOSITE"
 
-#DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/$FILENAME"
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$COMPOSITE/$FILENAME"
 
 DEST="$HOME/.yarn"
@@ -38,6 +37,6 @@ mkdir -p $DEST
 ( cd /tmp; ./yarn switch postinstall -H "/tmp")
 ( cd /tmp; mv ./.yarn "$HOME")
 
-echo "Above message is wrong..."
+echo "Finished."
 
 exit 0
