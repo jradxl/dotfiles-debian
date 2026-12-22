@@ -15,6 +15,10 @@ if [[ ! $(command -v lastversion) ]]; then
     exit 1
 fi
 
+curl -sS https://repo.yarnpkg.com/install | bash
+
+exit 0
+
 LATESTVERSION="$(lastversion --pre https://github.com/yarnpkg/zpm)"
 echo "Latest Yarn Version: $LATESTVERSION"
 
