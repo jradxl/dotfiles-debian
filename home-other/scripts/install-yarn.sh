@@ -36,7 +36,7 @@ mkdir -p $DEST
 
 ( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME";)
 ( cd /tmp; ./yarn switch postinstall -H "/tmp")
-( cd /tmp; mv ./.yarn "$DEST")
+( cd /tmp; mv ./.yarn "$HOME")
 
 echo "Above message is wrong..."
 
