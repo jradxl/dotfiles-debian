@@ -10,10 +10,13 @@ if [[ ! $(command -v unzip) ]]; then
     exit 1
 fi
 
-if [[ $(command -v lastversion) ]]; then
+if [[ ! $(command -v lastversion) ]]; then
     echo "LASTVERSION (via pipx) must be installed."
     exit 1
 fi
+
+LATESTVERSION="v$(lastversion --pre https://github.com/yarnpkg/zpm)"
+echo "Latest Yarn Version: $LATESTVERSION"
 
 curl -s "$URL" -O
 
