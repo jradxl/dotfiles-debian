@@ -15,7 +15,7 @@ if [[ ! $(command -v lastversion) ]]; then
     exit 1
 fi
 
-LATESTVERSION="v$(lastversion --pre https://github.com/yarnpkg/zpm)"
+LATESTVERSION="$(lastversion --pre https://github.com/yarnpkg/zpm)"
 echo "Latest Yarn Version: $LATESTVERSION"
 
 ##DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$LATESTVERSION/yarn-x86_64-unknown-linux-musl.zip"
@@ -23,11 +23,9 @@ echo "Latest Yarn Version: $LATESTVERSION"
 AAA="v6.0.0-rc.25"
 BBB="rc.25"
 
-if [[ "$AAA" == "$LATESTVERSION" ]]; then
-    echo AAA
-else
-    echo BBB
-fi
+#echo "${var:8}"
+echo "${LATESTVERSION:5}"
+
 exit 0
 
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$AAA/yarn-x86_64-unknown-linux-musl.zip"
