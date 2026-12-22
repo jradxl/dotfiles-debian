@@ -10,6 +10,6 @@ if [[ ! $(command -v unzip) ]]; then
     exit 1
 fi
 
-curl -L "$URL" -O
+curl -s "$URL" -O
 
 exit 0
