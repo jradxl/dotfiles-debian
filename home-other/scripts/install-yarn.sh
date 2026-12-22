@@ -30,6 +30,6 @@ echo "$COMPOSITE"
 
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/$FILENAME"
 
-( cd /tmp; curl -s "$DOWNLOADURL" -O; unzip "$FILENAME" )
+( cd /tmp; wget "$DOWNLOADURL"; unzip "$FILENAME" )
 
 exit 0
