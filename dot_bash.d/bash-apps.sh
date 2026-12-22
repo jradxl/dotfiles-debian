@@ -1,7 +1,7 @@
 echo ""
 echo "Showing versions of all installed Apps..."
 
-#20261218c
+#20261222a
 
 [[ $(command -v g ) ]] && echo "Installed G (voidint Goland Version Manager version: $(g --version | grep version | tr '\n' ' ')"
 [[ -s "${HOME}/.g/env" ]] && \. "${HOME}/.g/env"  # g shell setup
@@ -33,4 +33,23 @@ if [[ $(command -v nvm) ]]; then
 else
     echo "NVM is not installed."
 fi
+
+# YARN
+	if [[ -d "$HOME/.yarn" ]]; then
+	# export PATH="/home/jradley/.yarn/switch/bin:$PATH"
+	pathmunge "$HOME/.yarn/switch/bin"
+	source    "$HOME/.yarn/switch/env
+	# Installer, but updates .bashrc
+    # curl -sS https://repo.yarnpkg.com/install | bash
+	echo ""
+	#if [ -n "${BASH_VERSION-}" ] && command -v _init_completion >/dev/null 2>&1; then
+	#  . "/home/jradley/.yarn/switch/completions/yarn.bash"
+	#elif [ -n "${ZSH_VERSION-}" ] && command -v compdef >/dev/null 2>&1; then
+	#  . "/home/jradley/.yarn/switch/completions/yarn.zsh"
+	#fi
+	if [[ $(command -v yarn) ]]; then
+		echo "Yarn Version: $(yarn switch -v)"
+	fi
+fi
+# YARN END
 
