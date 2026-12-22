@@ -31,7 +31,7 @@ COMPOSITE="v$FRONT-$MIDDLE.$TAIL"
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$COMPOSITE/$FILENAME"
 
 DEST="$HOME/.yarn"
-mkdir -p $DEST
+rm -rf $DEST
 
 ( cd /tmp; wget -q "$DOWNLOADURL"; unzip -oqq "$FILENAME";  rm -rf "$FILENAME";)
 ( cd /tmp; ./yarn switch postinstall -H "/tmp")
