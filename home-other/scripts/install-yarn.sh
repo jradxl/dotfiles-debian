@@ -1,7 +1,7 @@
 #!/bin/bash
 
-URL="https://github.com/yarnpkg/zpm/releases/download/v6.0.0-rc.25/yarn-x86_64-unknown-linux-musl.zip"
-
+##URL="https://github.com/yarnpkg/zpm/releases/download/v6.0.0-rc.25/yarn-x86_64-unknown-linux-musl.zip"
+FILENAME="yarn-x86_64-unknown-linux-musl.zip"
 
 echo "Installing Yarn Switch, version 6+"
 
@@ -20,6 +20,6 @@ echo "Latest Yarn Version: $LATESTVERSION"
 
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/download/$LATESTVERSION/yarn-x86_64-unknown-linux-musl.zip"
 
-curl -s "$DOWNLOADURL" -O
+( cd /tmp; curl -s "$DOWNLOADURL" -O )
 
 exit 0
