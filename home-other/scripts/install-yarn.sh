@@ -19,13 +19,16 @@ LATESTVERSION="$(lastversion --pre https://github.com/yarnpkg/zpm)"
 echo "Latest Yarn Version: $LATESTVERSION"
 
 FRONT="${LATESTVERSION:0:5}"
-TAIL="${LATESTVERSION:5}"
-COMPOSITE="v$FRONT-$TAIL"
+MIDDLE="${LATESTVERSION:5:2}"
+TAIL="${LATESTVERSION:2}"
+COMPOSITE="v$FRONT-$MIDDLE.$TAIL"
+
+echo "$COMPOSITE"
 
 DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/yarn-x86_64-unknown-linux-musl.zip"
 echo "$DOWNLOADURL"
 
-wget "$DOWNLOADURL"
+#wget "$DOWNLOADURL"
 
 #( cd /tmp; curl -s "$DOWNLOADURL" -O )
 
