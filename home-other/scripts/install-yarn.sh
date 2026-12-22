@@ -33,4 +33,3 @@ DOWNLOADURL="https://github.com/yarnpkg/zpm/releases/tag/$COMPOSITE/yarn-x86_64-
 ( cd /tmp; curl -s "$DOWNLOADURL" -O )
 
 exit 0
-
